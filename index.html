@@ -1,583 +1,604 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Justin S. Porcincula | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Justin's portfolio</title>
+<meta name="description" content="Justin is a computer science student in the Philippines who builds web systems, designs brands and posters, and directs animated shorts.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Justin: web developer, graphic designer, video creator">
+<meta property="og:description" content="Web systems, brand design, photography and animated shorts by Justin, a computer science student in the Philippines.">
+<meta property="og:url" content="https://suduari.github.io/justinportfolio/">
+<meta property="og:image" content="https://suduari.github.io/justinportfolio/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Justin in a dark suit beside the words web developer, graphic designer, video creator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050708">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff7a3d'/%3E%3Cpath d='M19 7v12a5 5 0 0 1-9.5 2' fill='none' stroke='%231c0a02' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Poppins:wght@600;700&display=swap">
+<script>try{if(!location.hash&&!sessionStorage.seen&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.seen=1;document.documentElement.classList.add('intro')}}catch{}</script>
+<style>
+:root{color-scheme:dark;--bg:#050708;--deep:#0b1215;--ink:#e6efee;--soft:#a3b8b8;--fire:#ff7a3d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+.move{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;font-weight:600;letter-spacing:-.045em;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,6vw,84px)}
+h3{font-size:22px;letter-spacing:-.03em}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--fire);outline-offset:3px}
+nav{position:fixed;top:0;left:50%;z-index:5;transform:translateX(-50%)}
+details{width:230px;background:#000;border-radius:0 0 22px 22px;transition:width .3s}
+details[open]{width:min(330px,calc(100vw - 32px))}
+summary{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 24px;font-weight:600;font-size:16px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary span{color:var(--fire)}
+nav div{display:grid;padding:4px 24px 20px}
+nav a{padding:10px 0;font:600 24px/1 Poppins,"Segoe UI",sans-serif;text-decoration:none}
+nav a:hover{color:var(--fire)}
+.stage{position:relative;overflow:hidden;overflow:clip;isolation:isolate}
+.hero .stage{display:grid;align-content:end;min-height:100svh;padding:90px max(5vw,16px) clamp(32px,5vw,72px)}
+.hero .stage::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 25%,#050708d9 78%,var(--bg))}
+.title p{margin:clamp(20px,3vw,36px) 0 24px;font-size:clamp(19px,2vw,24px);line-height:1.4;max-width:36ch}
+.roll{display:grid;place-content:center;text-align:center;letter-spacing:-.04em;font:600 clamp(14px,4.1vw,62px)/1.4 Poppins,"Segoe UI",sans-serif}
+.roll p{max-width:none}
+.move #about{height:330vh;padding:0}
+.move #about .stage{max-width:none}
+.move .roll{perspective:1100px}
+.move .roll p{--a:calc((var(--n) - var(--p,0)*9.6 + .8)*17deg);grid-area:1/1;transform:translateZ(-380px) rotateX(calc(var(--a)*-1)) translateZ(380px);opacity:calc(cos(var(--a))*2.2 - 1.1);white-space:nowrap}
+/* .move is set by the script, unless the visitor asked for less motion */
+.move .stage{position:sticky;top:0;height:100svh}
+.move .hero{height:900vh}
+.move .title{transform:translateY(calc(var(--q)*40vh));opacity:calc(1 - var(--q)*2)}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border:2px solid var(--fire);border-radius:4px;background:var(--fire);color:#1c0a02;font:600 17px/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ff9361;border-color:#ff9361}
+.btn.line{background:#0507088c;border-color:var(--ink);color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--bg)}
+section{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+section>*{max-width:1240px;margin-inline:auto}
+.lead{margin-top:16px;color:var(--soft);font-size:19px}
+section>.lead{max-width:1240px}
+#resume{background:var(--deep)}
+.top{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:44px clamp(32px,5vw,80px);margin-top:clamp(36px,5vw,64px)}
+.cols h3{margin-bottom:18px;color:var(--fire)}
+.cols>div{border-top:2px solid #e6efee40;padding-top:22px}
+.cols h3{font-size:clamp(24px,2.2vw,30px)}
+.cols dl+h3{margin-top:34px}
+dl{margin:0}
+dt{font-weight:600}
+dd{margin:0 0 18px;color:var(--soft)}
+.by{overflow-wrap:anywhere}
+.move [data-s=in]:not(h2,a){transform:perspective(1100px) translateY(calc((1 - var(--p,0))*150px)) rotateX(calc((1 - var(--p,0))*-38deg));transform-origin:50% 0}
+@media print{
+  .move [data-s=in]{transform:none!important}
+  @page{margin:16mm}
+  :root{color-scheme:light;--deep:#fff;--ink:#111;--soft:#333;--fire:#111}
+  body{background:#fff;font-size:11pt}
+  nav,.hero,section:not(#resume),footer,dialog,button{display:none!important}
+  section{padding:0}
+  .cols{grid-template-columns:1fr 1fr;gap:20px 36px;margin-top:20px}
+  dd{margin-bottom:8px}
+}
+/* Videos: a sideways strip. Without .move it is a normal swipe row. */
+figure{margin:0}
+video{-webkit-touch-callout:none}
+#videos{background:var(--deep)}
+.strip{display:flex;gap:clamp(20px,4vw,64px);overflow-x:auto;padding-bottom:12px}
+.strip>*{flex:none}
+.strip header{width:min(78vw,520px);align-self:center}
+.strip figure{width:min(68vw,calc(66svh*9/16))}
+.strip video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:14px}
+.strip h3{margin-top:14px}
+.strip p{color:var(--soft);line-height:1.4}
+.move #videos{height:600vh;padding:0}
+.move #videos .stage{max-width:none;display:grid;align-content:center;padding-top:40px}
+.move .strip{overflow:visible;width:max-content;padding-inline:max(5vw,16px) calc(50vw - min(34vw,33svh*9/16));transform:translateX(calc((100vw - 100%)*var(--p,0)))}
+.move .strip figure{transform:scale(.84) rotate(-3deg);opacity:.45;transition:transform .45s,opacity .45s}
+.move .strip figure:nth-child(odd){transform:scale(.84) rotate(3deg)}
+.move .strip figure.now{transform:none;opacity:1}
+/* Code: each project slides over the one before it */
+#code{padding-inline:0;padding-bottom:0}
+#code>h2{padding-inline:max(5vw,16px)}
+#code>article{max-width:none;margin-top:clamp(32px,4vw,56px)}
+.card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,5vw,80px);align-items:center;min-height:100svh;padding:76px max(5vw,16px) 40px;background:var(--c);color:var(--t)}
+.card h3{font-size:clamp(34px,4.6vw,70px);line-height:1.04}
+.card p{margin-top:18px}
+.card a{display:inline-block;margin:14px 20px 0 0;padding-block:10px;font-weight:600}
+.card :focus-visible{outline-color:currentColor}
+.laptop{perspective:1500px}
+.laptop img{width:100%;border:clamp(7px,1vw,14px) solid #14181a;border-radius:clamp(12px,1.4vw,20px) clamp(12px,1.4vw,20px) 0 0;background:#14181a}
+.laptop::after{content:"";display:block;height:clamp(12px,1.5vw,22px);margin-inline:-5%;border-radius:3px 3px 18px 18px;background:linear-gradient(#cfd6d8,#7f8a8e)}
+@media(max-width:760px){.card{grid-template-columns:1fr;align-content:center;gap:24px}.laptop{order:-1;padding-inline:5%}.card h3{font-size:34px}.card p{margin-top:12px;font-size:16px;line-height:1.5}}
+.move .laptop img{transform-origin:50% 100%;transform:rotateX(calc((1 - min(1,var(--p,0)*1.15))*-82deg))}
+@media(min-height:640px){.move #code>article{position:sticky;top:0;margin-top:0}.move #code>h2{margin-bottom:clamp(32px,4vw,56px)}}
+/* Grape Nuts Wine: every new picture opens from the logo as a growing circle */
+.wine img{width:100%;height:auto}
+.wine .stage{max-width:none;display:grid;gap:16px}
+.wine .words{padding:0 max(5vw,16px) clamp(28px,5vw,64px)}
+.wine .words p{margin-top:12px}
+#design{padding:0}
+#design>h2{max-width:none;padding:clamp(56px,8vw,110px) max(5vw,16px) clamp(28px,4vw,48px)}
+.move .wine{height:480vh}
+.move .wine img{position:absolute;inset:0;height:100%;object-fit:cover}
+.move .wine .open{clip-path:circle(calc(clamp(0,var(--p,0)*4.3 - var(--n),1)*145%) at var(--at))}
+.move .wine .words{position:absolute;inset:auto 0 0;z-index:1;padding-top:180px;background:linear-gradient(transparent,#050708f2 62%)}
+/* Posters open like a hand of cards */
+.fan{display:flex;gap:16px;overflow-x:auto;padding:0 max(5vw,16px) 12px}
+.fan a{flex:none;width:min(62vw,300px)}
+.fan img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;box-shadow:0 18px 50px #000a}
+.posters{padding:0}
+.posters h2{max-width:none;padding:0 max(5vw,16px) 24px}
+.posters .stage{max-width:none}
+.move .posters{height:290vh}
+.move .posters h2{padding-top:84px}
+.move .fan{display:block;padding:0;overflow:visible}
+.move .fan a{--f:min(1,var(--p,0)*1.25);position:absolute;left:50%;top:55%;width:min(38vw,38svh,360px);transform:translate(-50%,-50%) translate(calc(var(--i)*var(--f)*min(11.5vw,210px)),calc(var(--i)*var(--i)*var(--f)*5px + (1 - var(--f))*30vh)) rotate(calc(var(--i)*(var(--f)*6deg + 3deg)))}
+.move .fan img{transition:transform .3s}
+.move .fan a:hover,.move .fan a:focus-visible{z-index:2}
+.move .fan a:hover img,.move .fan a:focus-visible img{transform:translateY(-24px) scale(1.08)}
+/* Photos: columns drift against each other, color arrives as you reach them */
+#photos{overflow:clip}
+#photos>h2{margin-bottom:clamp(28px,4vw,56px)}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);align-items:start}
+.photos>div{display:grid;gap:clamp(10px,1.6vw,22px)}
+.photos img{width:100%;border-radius:10px}
+.move .photos>div{transform:translateY(calc((var(--p,0) - .5)*var(--go)))}
+.move .photos a{transform:none}
+.move .photos img{filter:grayscale(1) brightness(.6);transform:scale(.92);transition:filter .9s,transform .9s}
+.move .photos .on img,.move .photos a:focus-visible img{filter:none;transform:none}
+@media(max-width:700px){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}.photos>div:last-child{grid-column:span 2}.move .photos>div:last-child{transform:none}}
+/* Contact: the fire opens to the whole screen */
+#contact{padding:0}
+#contact .stage{max-width:none;display:grid;place-content:center;gap:24px;min-height:100svh;padding:72px max(5vw,16px);text-align:center}
+#contact h2{font-size:clamp(52px,11vw,170px);line-height:.98}
+#contact p{margin-inline:auto;font-size:20px}
+#contact .go{justify-content:center}
+#contact img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;filter:brightness(.42)}
+.move #contact{height:210vh}
+.move #contact img{clip-path:inset(calc((1 - min(1,var(--p,0)*1.3))*38%) calc((1 - min(1,var(--p,0)*1.3))*30%) round 14px)}
+dialog{max-width:min(94vw,1300px);max-height:94svh;padding:0;border:0;background:none;overflow:visible}
+dialog::backdrop{background:#030809f0}
+dialog img{max-height:86svh;width:auto;margin:auto;border-radius:6px}
+dialog button{display:block;margin:12px auto 0}
+/* Extra motion */
+.words-by{overflow:clip;padding:clamp(40px,7vw,100px) 0;background:var(--fire);color:#1c0a02}
+.words-by>div{display:flex;gap:.32em;align-items:center;width:max-content;max-width:none;letter-spacing:-.05em;font:600 clamp(60px,10.5vw,165px)/1.25 Poppins,"Segoe UI",sans-serif;white-space:nowrap}
+.words-by b{font-weight:600}
+.words-by img{width:1.15em;max-width:none;height:.62em;object-fit:cover;border-radius:.31em}
+.move .words-by>div{transform:translateX(calc(var(--p,0)*-46%))}
+.move .words-by>div+div{transform:translateX(calc((1 - var(--p,0))*-46%))}
+.w{display:inline-block;overflow:clip;overflow-clip-margin:.02em;padding:.1em .05em .2em;margin:-.1em -.05em -.2em}
+.w>span{display:inline-block;transition:transform .8s calc(var(--i)*80ms) cubic-bezier(.2,.9,.2,1)}
+.move h2:not(.on) .w>span{transform:translateY(130%)}
+.glow{display:none}
+.move .glow{display:block;position:absolute;inset:0;z-index:-1}
+.glow img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}
+.glow img.now{opacity:.62}
+.move .card{position:relative;transform-origin:50% 0;transform:scale(calc(1 - var(--cover,0)*.1));border-radius:calc(var(--cover,0)*36px)}
+.move .card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#050708;opacity:calc(var(--cover,0)*.72);pointer-events:none}
+.move .laptop{transform:perspective(1300px) rotateY(calc(var(--tx,0)*9deg)) rotateX(calc(var(--ty,0)*-5deg));transition:transform .25s ease-out}
+.move .fan a:hover img{transform:perspective(800px) translateY(-24px) scale(1.12) rotateY(calc(var(--tx,0)*16deg)) rotateX(calc(var(--ty,0)*-12deg))}
+.move .photos .on:hover img{transform:perspective(800px) scale(1.04) rotateY(calc(var(--tx,0)*12deg)) rotateX(calc(var(--ty,0)*-9deg));transition-duration:.25s}
+.label{position:fixed;top:-34px;left:-34px;z-index:6;display:grid;place-content:center;width:68px;height:68px;border-radius:50%;background:var(--fire);color:#1c0a02;font-weight:600;font-size:16px;pointer-events:none;scale:0;transition:scale .2s}
+.label.on{scale:1}
+#embers{display:none}
+.move #embers{display:block;position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+.move summary{position:relative}
+.move summary::after{content:"";position:absolute;left:22px;right:22px;bottom:5px;height:3px;border-radius:2px;background:var(--fire);transform:scaleX(var(--page,0));transform-origin:0 50%}
+/* Film feel: the name splits open on the first visit, light grain over everything */
+.curtain{display:none}
+.intro .curtain{display:block;position:fixed;inset:0;z-index:9;pointer-events:none;animation:gone 0s 2.1s forwards}
+.curtain i{position:absolute;left:0;right:0;height:50.1%;overflow:hidden;background:#050708;animation:up .85s 1.2s cubic-bezier(.75,0,.2,1) forwards}
+.curtain i:first-child{top:0}
+.curtain i:last-child{bottom:0;animation-name:down}
+.curtain b{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);font:700 clamp(84px,24vw,460px)/1 Poppins,"Segoe UI",sans-serif;letter-spacing:-.06em;text-transform:uppercase;white-space:nowrap;animation:name 1s cubic-bezier(.2,.8,.2,1) backwards}
+.curtain i:last-child b{bottom:auto;top:0;transform:translate(-50%,-50%)}
+@keyframes name{from{opacity:0;letter-spacing:.25em}}
+@keyframes up{to{transform:translateY(-101%)}}
+@keyframes down{to{transform:translateY(101%)}}
+@keyframes gone{to{visibility:hidden}}
+.move::after{content:"";position:fixed;inset:0;z-index:8;pointer-events:none;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.4'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* Resume: projects as a large list */
+.label-h{margin:clamp(40px,6vw,72px) auto 14px;color:var(--fire);font-size:clamp(24px,2.2vw,30px)}
+.rows a{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:6px clamp(20px,4vw,60px);align-items:center;padding:clamp(18px,2.4vw,34px) 0;border-top:2px solid #e6efee40;text-decoration:none;transition:padding .3s,color .3s}
+.rows a:last-child{border-bottom:2px solid #e6efee40}
+.rows strong{font:600 clamp(28px,4.3vw,62px)/1.08 Poppins,"Segoe UI",sans-serif;letter-spacing:-.045em}
+.rows span{color:var(--soft)}
+@media(hover:hover){.rows:hover a{color:#e6efee70}.rows a:hover{padding-left:22px;color:var(--fire)}}
+.peek{position:fixed;top:0;left:0;z-index:4;width:min(34vw,440px);aspect-ratio:16/10;border-radius:12px;box-shadow:0 30px 70px #000c;pointer-events:none;opacity:0;scale:.7;rotate:var(--turn,0deg);transition:opacity .2s,scale .25s,rotate .3s,translate .18s ease-out}
+.peek.on{opacity:1;scale:1}
+@media(max-width:700px){.rows a{grid-template-columns:1fr}}
+@media print{.curtain,.peek,.move::after{display:none!important}.rows a{padding:7px 0;border-color:#999!important}.rows strong{font-size:14pt}h2,h3,.rows strong{letter-spacing:0!important}.w,.w>span{display:inline!important}.label-h{margin:16px 0 6px;font-size:16pt}.cols{grid-template-columns:1fr 1fr 1fr!important}}
+@media print{.w>span,.move h2:not(.on) .w>span{transform:none!important}.label{display:none!important}.cols>div{border-color:#999;padding-top:10px}}
+/* Opening: solid words behind the person, outlined where they cross in front */
+h1{font-size:clamp(44px,5vw,76px)}
+.title{max-width:390px}
+.title p{margin:10px 0 20px;font-size:18px;line-height:1.45}
+.stage{--q:min(1,var(--p,0)*8)}
+.cast{position:absolute;inset:0;z-index:-1;--w:min(88vw,70svh);background:#050708}
+.cast::before{content:"";position:absolute;inset:-12%;background:radial-gradient(52% 50% at 50% 44%,#559fb0,#16323a 55%,transparent);transform:translate(calc(var(--mx,0)*13vw),calc(var(--my,0)*8vh));transition:transform .5s ease-out}
+.me{position:absolute;left:50%;bottom:0;width:var(--w);max-width:none;transform:translateX(-50%)}
+.roles{position:absolute;inset:0;font:700 clamp(50px,9.8vw,180px)/1 Poppins,"Segoe UI",sans-serif;letter-spacing:-.05em;text-transform:uppercase}
+.roles b{position:absolute;inset:0;opacity:0}
+.roles b:first-child{opacity:1}
+.roles i{position:absolute;font-style:normal;left:3vw;top:13%}
+.roles i+i{left:auto;right:3.4vw;top:62%}
+.edge{color:transparent;-webkit-text-stroke:2px #fff;-webkit-mask:url(images/me.webp) 50% 100%/var(--w) auto no-repeat;mask:url(images/me.webp) 50% 100%/var(--w) auto no-repeat}
+.hero .stage::after{background:linear-gradient(transparent 60%,#050708d9 92%,var(--bg))}
+.move .cast{transform:scale(calc(1 + var(--q)*1.5));transform-origin:50% 55%;opacity:calc(2.4 - var(--q)*2.6)}
+.move .roles b{animation:role 9s calc(var(--n)*3s) infinite backwards}
+@keyframes role{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+.move .roles i{animation:slide 9s calc(var(--n)*3s) cubic-bezier(.2,.9,.2,1) infinite backwards;transform:translate(calc(var(--q)*-60vw + var(--mx,0)*12px),calc(var(--my,0)*8px))}
+.move .roles i+i{animation-name:slide2;transform:translate(calc(var(--q)*60vw + var(--mx,0)*-16px),calc(var(--my,0)*-8px))}
+@keyframes slide{0%{translate:-30vw 0}7%,30%{translate:0 0}34%,100%{translate:0 -8vh}}
+@keyframes slide2{0%{translate:30vw 0}7%,30%{translate:0 0}34%,100%{translate:0 8vh}}
+@media(max-width:700px){.me{bottom:32svh}.edge{-webkit-mask-position:50% calc(100% - 32svh);mask-position:50% calc(100% - 32svh)}.roles i{top:14%}.roles i+i{top:47%}}
+/* After the opening: his work circles each word in 3D, then piles up into a wall */
+@property --idle{syntax:"<angle>";inherits:true;initial-value:0deg}
+@keyframes idle{to{--idle:360deg}}
+.acts{display:none}
+.move .acts{display:block;position:absolute;inset:0;z-index:-1;background:#050708}
+.act{--k:calc((var(--p,0) - .155)/.205 - var(--n));--e:clamp(0,(var(--k) + .42)/.55,1);--o:clamp(0,(var(--k) - .8)/.5,1);
+  --r:calc(max(46vw,250px)*(1 + (1 - var(--e))*1.6 + var(--o)*1.5));position:absolute;inset:0;perspective:max(92vw,720px);visibility:hidden}
+.act.live{visibility:visible}
+.act.live .orbit{animation:idle 46s linear infinite}
+.act::before{content:"";position:absolute;inset:0;background:radial-gradient(62% 62% at 50% 50%,var(--glow),transparent);opacity:calc(var(--e)*(1 - var(--o)))}
+.act:nth-child(1){--glow:#1d6b7c}.act:nth-child(2){--glow:#b04a1c}.act:nth-child(3){--glow:#8c2a78}
+.orbit{position:absolute;inset:0;transform-style:preserve-3d}
+.acts b{position:absolute;left:50%;top:50%;font:700 clamp(68px,17vw,300px)/1 Poppins,"Segoe UI",sans-serif;letter-spacing:-.06em;white-space:nowrap;transform:translate(-50%,-50%)}
+.act b{transform:translate(-50%,-50%) translateZ(calc((1 - var(--e))*-2200px + var(--o)*700px));opacity:calc(min((var(--e) - .7)*4.5,1 - var(--o)*2.7))}
+.acts .rim{color:transparent;-webkit-text-stroke:2px #fff}
+.orbit>img,.orbit>video{--a:calc(var(--i) + var(--idle) + var(--k)*170deg);position:absolute;left:50%;top:50%;height:min(33svh,46vw);width:auto;max-width:max(25vw,150px);object-fit:cover;border-radius:12px;
+  transform:translate(-50%,-50%) translateY(calc((1 - var(--e))*70svh)) rotateX(-9deg) rotateY(var(--a)) translateZ(var(--r)) rotateY(calc(var(--a)*-1)) rotateX(9deg);
+  opacity:calc((.62 + .38*cos(var(--a)))*min(1,var(--e)*2)*(1 - var(--o)*var(--o)))}
+.orbit>.w{height:min(24svh,20vw);height:max(min(24svh,20vw),110px);max-width:max(32vw,176px)}
+.wall{--f:clamp(0,(var(--p,0) - .76)/.22,1);position:absolute;inset:0;overflow:clip;opacity:calc(var(--f)*5)}
+.slab{position:absolute;width:max-content;left:50%;top:50%;display:grid;gap:clamp(10px,1.4vw,22px);transform:translate(-50%,-50%) perspective(1300px) rotateX(26deg) rotateZ(-9deg) scale(calc(1.95 - var(--f)*.65))}
+.slab div{display:flex;gap:clamp(10px,1.4vw,22px);transform:translateX(calc(var(--f)*-14vw + 5vw))}
+.slab div:nth-child(even){transform:translateX(calc(var(--f)*14vw - 5vw))}
+.slab img{flex:none;height:clamp(120px,25svh,290px);width:auto;max-width:none;border-radius:10px;opacity:calc(1 - var(--f)*.42)}
+.wall b{font-size:clamp(96px,27vw,520px);text-transform:uppercase}
+.wall b:last-child{clip-path:inset(calc(100% - var(--f)*var(--f)*112%) -5% -10% -5%)}
+</style>
 </head>
 <body>
-
-<!-- ===================== NAV ===================== -->
-<nav>
-  <div class="nav-logo">&gt; JSP_</div>
-  <ul class="nav-links">
-    <li><a href="#about">ABOUT</a></li>
-    <li><a href="#skills">SKILLS</a></li>
-    <li><a href="#projects">PROJECTS</a></li>
-    <li><a href="#contact">CONTACT</a></li>
-  </ul>
+<div class="curtain" aria-hidden="true"><i><b>Justin</b></i><i><b>Justin</b></i></div>
+<nav aria-label="Main">
+  <details>
+    <summary><time id="clock">Justin</time><span>Menu</span></summary>
+    <div><a href="#top">Top</a><a href="#resume">Resume</a><a href="#videos">Videos</a><a href="#code">Code</a><a href="#design">Design</a><a href="#photos">Photos</a><a href="#contact">Contact</a></div>
+  </details>
 </nav>
-
-<!-- ===================== HERO ===================== -->
-<section id="hero">
-  <svg style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none" aria-hidden="true">
-    <text class="star" x="8%"  y="20%" fill="#00ff41" font-size="10" style="--dur:1.7s">★</text>
-    <text class="star" x="92%" y="15%" fill="#00f5ff" font-size="8"  style="--dur:2.3s">★</text>
-    <text class="star" x="5%"  y="75%" fill="#ffe600" font-size="6"  style="--dur:1.4s">★</text>
-    <text class="star" x="95%" y="80%" fill="#ff006e" font-size="12" style="--dur:3s">★</text>
-    <text class="star" x="50%" y="8%"  fill="#00ff41" font-size="7"  style="--dur:2s">★</text>
-    <text class="star" x="75%" y="55%" fill="#00f5ff" font-size="5"  style="--dur:1.9s">●</text>
-    <text class="star" x="22%" y="60%" fill="#ffe600" font-size="5"  style="--dur:2.6s">●</text>
-  </svg>
-
-  <div class="hero-sprite" aria-hidden="true">👾</div>
-  <h1 class="hero-title">JUSTIN S. PORCINCULA<span class="cursor"></span></h1>
-  <p class="hero-sub">COMPUTER SCIENCE STUDENT &nbsp;/&nbsp; DEVELOPER &amp; DESIGNER</p>
-
-  <div class="hero-status">
-    ⚔ &nbsp; LEVEL 3 CS STUDENT &nbsp; | &nbsp; QUEST: GRAD &amp; LAND JOB &nbsp; ⚔
-  </div>
-
-  <div class="hp-bar-wrap" style="max-width:460px;width:100%;margin-bottom:40px">
-    <span class="hp-label">HP</span>
-    <div class="hp-bar"><div class="hp-fill"></div></div>
-    <span class="hp-val">87 / 100</span>
-  </div>
-
-  <div class="hero-btns">
-    <a href="#projects" class="btn-pixel btn-green">▶ VIEW GALLERY</a>
-    <button type="button" class="btn-pixel btn-yellow" onclick="openCertificates()">🏆 CERTIFICATES</button>
-    <a href="#contact"  class="btn-pixel btn-outline">✉ CONTACT ME</a>
-  </div>
-</section>
-
-<!-- ===================== ABOUT ===================== -->
-<section id="about">
-  <div class="section-header"># ABOUT_ME</div>
-  <div class="section-rule"></div>
-
-  <div class="about-grid">
-    <!-- Pixel avatar -->
-    <div class="about-avatar">
-      <div class="pixel-border" style="padding:20px;background:var(--pixel-dark);max-width:260px;margin:0 auto">
-        <svg viewBox="0 0 160 200" width="100%" style="image-rendering:pixelated" aria-label="Pixel art avatar of Justin">
-          <rect width="160" height="200" fill="#1a1a2e"/>
-          <rect x="50" y="20" width="60" height="60" fill="#c8a882"/>
-          <rect x="48" y="18" width="64" height="14" fill="#1a0a00"/>
-          <rect x="48" y="18" width="8"  height="30" fill="#1a0a00"/>
-          <rect x="62" y="42" width="10" height="10" fill="#fff"/>
-          <rect x="88" y="42" width="10" height="10" fill="#fff"/>
-          <rect x="64" y="44" width="6"  height="6"  fill="#111"/>
-          <rect x="90" y="44" width="6"  height="6"  fill="#111"/>
-          <rect x="65" y="45" width="2"  height="2"  fill="#fff"/>
-          <rect x="91" y="45" width="2"  height="2"  fill="#fff"/>
-          <rect x="68" y="62" width="4"  height="4"  fill="#111"/>
-          <rect x="88" y="62" width="4"  height="4"  fill="#111"/>
-          <rect x="72" y="66" width="16" height="4"  fill="#111"/>
-          <rect x="68" y="80" width="24" height="12" fill="#c8a882"/>
-          <rect x="40" y="92" width="80" height="70" fill="#0f3460"/>
-          <rect x="68" y="92" width="8"  height="14" fill="#c8a882"/>
-          <rect x="84" y="92" width="8"  height="14" fill="#c8a882"/>
-          <rect x="36" y="152" width="88" height="6" fill="#333"/>
-          <rect x="44" y="122" width="72" height="34" fill="#111"/>
-          <rect x="48" y="126" width="64" height="26" fill="#0d0d2e"/>
-          <rect x="52" y="130" width="30" height="3"  fill="#00ff41"/>
-          <rect x="52" y="136" width="44" height="3"  fill="#00f5ff"/>
-          <rect x="52" y="142" width="20" height="3"  fill="#ffe600"/>
-          <rect x="20"  y="94"  width="20" height="54" fill="#0f3460"/>
-          <rect x="120" y="94"  width="20" height="54" fill="#0f3460"/>
-          <rect x="18"  y="148" width="22" height="14" fill="#c8a882"/>
-          <rect x="120" y="148" width="22" height="14" fill="#c8a882"/>
-          <rect x="52"  y="162" width="24" height="30" fill="#222"/>
-          <rect x="84"  y="162" width="24" height="30" fill="#222"/>
-          <rect x="46"  y="188" width="32" height="10" fill="#111"/>
-          <rect x="82"  y="188" width="32" height="10" fill="#111"/>
-        </svg>
-        <div style="font-family:var(--font-pixel);font-size:7px;color:var(--pixel-green);text-align:center;margin-top:10px;text-shadow:0 0 6px var(--pixel-green)">PLAYER_01</div>
-      </div>
+<main>
+<header class="hero" id="top" data-s="pin">
+  <div class="stage">
+    <div class="acts" aria-hidden="true">
+      <div class="act" style="--n:0"><div class="orbit"><b>I code</b><img src="images/screens/crs.webp" alt="" class="w" style="--i:0deg"><img src="images/screens/registrar.webp" alt="" class="w" style="--i:60deg"><img src="images/screens/concern.webp" alt="" class="w" style="--i:120deg"><img src="images/screens/crs.webp" alt="" class="w" style="--i:180deg"><img src="images/screens/registrar.webp" alt="" class="w" style="--i:240deg"><img src="images/screens/concern.webp" alt="" class="w" style="--i:300deg"></div><b class="rim">I code</b></div>
+      <div class="act" style="--n:1"><div class="orbit"><b>I design</b><img src="images/small/motor.webp" alt="" class="" style="--i:0deg"><img src="images/small/gaia-final-2.webp" alt="" class="" style="--i:45deg"><img src="images/small/orange-smoothie.webp" alt="" class="" style="--i:90deg"><img src="images/small/gaia-final-3.webp" alt="" class="" style="--i:135deg"><img src="images/small/648768822-1692863058554735-3711085617872190645-n-1.webp" alt="" class="" style="--i:180deg"><img src="images/small/pubmat.webp" alt="" class="" style="--i:225deg"><img src="images/small/model-male-brick.webp" alt="" class="" style="--i:270deg"><img src="images/small/646852232-942442471571443-6242313752561313953-n.webp" alt="" class="" style="--i:315deg"></div><b class="rim">I design</b></div>
+      <div class="act" style="--n:2"><div class="orbit"><b>I animate</b><video src="videos/loops/wait-lang-ma.mp4" poster="videos/wait-lang-ma.webp" muted loop playsinline preload="none" style="--i:0deg"></video><video src="videos/loops/dont-wake-the-giant.mp4" poster="videos/dont-wake-the-giant.webp" muted loop playsinline preload="none" style="--i:60deg"></video><video src="videos/loops/the-naughty-list.mp4" poster="videos/the-naughty-list.webp" muted loop playsinline preload="none" style="--i:120deg"></video><video src="videos/loops/money-lifespan.mp4" poster="videos/money-lifespan.webp" muted loop playsinline preload="none" style="--i:180deg"></video><video src="videos/loops/whats-her-name.mp4" poster="videos/whats-her-name.webp" muted loop playsinline preload="none" style="--i:240deg"></video><video src="videos/loops/dont-yawn.mp4" poster="videos/dont-yawn.webp" muted loop playsinline preload="none" style="--i:300deg"></video></div><b class="rim">I animate</b></div>
+      <div class="wall"><div class="slab"><div><img src="images/small/picture-101-food-photography.webp" alt=""><img src="images/small/gaia-final-2.webp" alt=""><img src="images/small/648768822-1692863058554735-3711085617872190645-n-1.webp" alt=""><img src="images/small/picture-103-landscape-photography.webp" alt=""><img src="images/small/scene-104-fine-art-photography.webp" alt=""><img src="images/small/648405393-912494454993214-7194194745404823131-n.webp" alt=""><img src="images/small/motor.webp" alt=""><img src="images/small/picture-105-abstract-photgraphy.webp" alt=""><img src="images/small/scene-101-urban-exploration-photography.webp" alt=""><img src="images/small/model-male-brick.webp" alt=""><img src="images/small/pubmat.webp" alt=""></div><div><img src="images/small/picture-105-abstract-photgraphy.webp" alt=""><img src="images/small/scene-101-urban-exploration-photography.webp" alt=""><img src="images/small/model-male-brick.webp" alt=""><img src="images/small/pubmat.webp" alt=""><img src="images/small/scene-103-experimental-photography.webp" alt=""><img src="images/small/scene-105-macro-photography.webp" alt=""><img src="images/small/orange-smoothie.webp" alt=""><img src="images/small/gaia-final-3.webp" alt=""><img src="images/small/pitcure-102-architectural-photography.webp" alt=""><img src="images/small/picture-104-wildlife-photography.webp" alt=""><img src="images/small/646852232-942442471571443-6242313752561313953-n.webp" alt=""></div><div><img src="images/small/gaia-final-3.webp" alt=""><img src="images/small/pitcure-102-architectural-photography.webp" alt=""><img src="images/small/picture-104-wildlife-photography.webp" alt=""><img src="images/small/646852232-942442471571443-6242313752561313953-n.webp" alt=""><img src="images/small/picture-101-food-photography.webp" alt=""><img src="images/small/gaia-final-2.webp" alt=""><img src="images/small/648768822-1692863058554735-3711085617872190645-n-1.webp" alt=""><img src="images/small/picture-103-landscape-photography.webp" alt=""><img src="images/small/scene-104-fine-art-photography.webp" alt=""><img src="images/small/648405393-912494454993214-7194194745404823131-n.webp" alt=""><img src="images/small/motor.webp" alt=""></div><div><img src="images/small/picture-103-landscape-photography.webp" alt=""><img src="images/small/scene-104-fine-art-photography.webp" alt=""><img src="images/small/648405393-912494454993214-7194194745404823131-n.webp" alt=""><img src="images/small/motor.webp" alt=""><img src="images/small/picture-105-abstract-photgraphy.webp" alt=""><img src="images/small/scene-101-urban-exploration-photography.webp" alt=""><img src="images/small/model-male-brick.webp" alt=""><img src="images/small/pubmat.webp" alt=""><img src="images/small/scene-103-experimental-photography.webp" alt=""><img src="images/small/scene-105-macro-photography.webp" alt=""><img src="images/small/orange-smoothie.webp" alt=""></div><div><img src="images/small/pubmat.webp" alt=""><img src="images/small/scene-103-experimental-photography.webp" alt=""><img src="images/small/scene-105-macro-photography.webp" alt=""><img src="images/small/orange-smoothie.webp" alt=""><img src="images/small/gaia-final-3.webp" alt=""><img src="images/small/pitcure-102-architectural-photography.webp" alt=""><img src="images/small/picture-104-wildlife-photography.webp" alt=""><img src="images/small/646852232-942442471571443-6242313752561313953-n.webp" alt=""><img src="images/small/picture-101-food-photography.webp" alt=""><img src="images/small/gaia-final-2.webp" alt=""><img src="images/small/648768822-1692863058554735-3711085617872190645-n-1.webp" alt=""></div><div><img src="images/small/646852232-942442471571443-6242313752561313953-n.webp" alt=""><img src="images/small/picture-101-food-photography.webp" alt=""><img src="images/small/gaia-final-2.webp" alt=""><img src="images/small/648768822-1692863058554735-3711085617872190645-n-1.webp" alt=""><img src="images/small/picture-103-landscape-photography.webp" alt=""><img src="images/small/scene-104-fine-art-photography.webp" alt=""><img src="images/small/648405393-912494454993214-7194194745404823131-n.webp" alt=""><img src="images/small/motor.webp" alt=""><img src="images/small/picture-105-abstract-photgraphy.webp" alt=""><img src="images/small/scene-101-urban-exploration-photography.webp" alt=""><img src="images/small/model-male-brick.webp" alt=""></div></div><b class="rim">Justin</b><b>Justin</b></div>
     </div>
-
-    <div class="about-text">
-      <p>Hi! I'm <span class="highlight">Justin S. Porcincula</span>, a passionate Computer Science student who loves building and designing things.</p>
-      <p>Based in the <span class="accent">Philippines 🇵🇭</span>, I combine coding with creative design — working in Photoshop and Illustrator alongside my development projects.</p>
-      <p>When I'm not studying algorithms or debugging at midnight, I'm crafting digital art, posters, and vector illustrations.</p>
-      <p>Currently seeking internships, collaborations, and new <span class="highlight">side quests</span>.</p>
-      <div class="hp-bar-wrap">
-        <span class="hp-label">HP</span>
-        <div class="hp-bar"><div class="hp-fill"></div></div>
-        <span class="hp-val">87 / 100</span>
-      </div>
-      <div class="hp-bar-wrap">
-        <span class="hp-label xp-label">XP</span>
-        <div class="hp-bar"><div class="hp-fill xp-fill"></div></div>
-        <span class="hp-val xp-val">6200 / 10000</span>
-      </div>
+    <div class="cast">
+      <div class="roles solid" aria-hidden="true"><b style="--n:0"><i>Web</i><i>developer</i></b><b style="--n:1"><i>Graphic</i><i>designer</i></b><b style="--n:2"><i>Video</i><i>creator</i></b></div>
+      <img class="me" src="images/me.webp" alt="Justin in a dark suit and tie" fetchpriority="high">
+      <div class="roles edge" aria-hidden="true"><b style="--n:0"><i>Web</i><i>developer</i></b><b style="--n:1"><i>Graphic</i><i>designer</i></b><b style="--n:2"><i>Video</i><i>creator</i></b></div>
+    </div>
+    <div class="title">
+      <h1>Justin</h1>
+      <p>Computer science student in the Philippines. I build web systems, design brands and direct animated shorts.</p>
+      <div class="go"><a class="btn" href="#resume">See my resume</a><a class="btn line" href="mailto:justin45la@gmail.com">Email me</a></div>
+    </div>
+  </div>
+</header>
+<section id="resume">
+  <div class="top">
+    <div>
+      <h2>Justin's resume</h2>
+      <p class="lead">Open to jobs and internships in web development and design.</p>
+      <p class="by">Camarines Norte, Philippines · <a href="mailto:justin45la@gmail.com">justin45la@gmail.com</a> · <a href="https://github.com/suduari">github.com/suduari</a></p>
+    </div>
+    <button class="btn line" onclick="print()">Print or save as PDF</button>
+  </div>
+  <h3 class="label-h">Project experience</h3>
+  <div class="rows">
+    <a href="#crs" data-peek="images/screens/crs.webp"><strong>Classroom Reservation System</strong><span>Team project, 2026. Built admin and teacher room screens, the schedule view and the mobile layout.</span></a>
+    <a href="#registrar" data-peek="images/screens/registrar.webp"><strong>Registrar Request System</strong><span>Class team project, 2026. Java server and web portal for school document requests.</span></a>
+    <a href="#concern" data-peek="images/screens/concern.webp"><strong>Student Concern System</strong><span>2026. Next.js app where students file concerns and staff follow them up.</span></a>
+  </div>
+  <div class="cols">
+    <div data-s="in">
+      <h3>Education</h3>
+      <dl>
+        <dt>BS Computer Science</dt><dd>Mabini Colleges, 2025 to 2029 (expected)</dd>
+        <dt>Accountancy, Business and Management</dt><dd>Vinzons Pilot High School, 2022 to 2025</dd>
+      </dl>
+    </div>
+    <div data-s="in">
+      <h3>Skills</h3>
+      <dl>
+        <dt>Code</dt><dd>Java, Python, JavaScript, TypeScript, HTML, CSS, C / C++</dd>
+        <dt>Web and data</dt><dd>React, Next.js, Node.js, Express, MySQL, Prisma, Git</dd>
+        <dt>Design</dt><dd>Photoshop, Illustrator, photography</dd>
+      </dl>
+    </div>
+    <div data-s="in">
+      <h3>Certificates</h3>
+      <dl>
+        <dt>TESDA Online Program, 2026</dt><dd>Introduction to Visual Graphic Design<br>Developing Designs for a Logo<br>Developing Designs for Print Media<br>Developing Designs for Product Packaging<br>Developing Designs for User Experience<br>Designing Booth and Product/Window Display<br>Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamentals</dd>
+      </dl>
     </div>
   </div>
 </section>
-
-<!-- ===================== SKILLS ===================== -->
-<section id="skills">
-  <div class="section-header"># SKILL_TREE</div>
-  <div class="section-rule"></div>
-
-  <div class="skills-grid">
-    <div class="skill-card pixel-border">
-      <div class="skill-card-title">⚙ LANGUAGES</div>
-      <div class="skill-item"><span class="skill-name">Python</span>     <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Java</span>       <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">JavaScript</span> <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">C / C++</span>    <div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">HTML / CSS</span> <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
-    </div>
-
-    <div class="skill-card pixel-border-cyan">
-      <div class="skill-card-title" style="color:var(--pixel-cyan)">🛡 FRAMEWORKS</div>
-      <div class="skill-item"><span class="skill-name">React</span>      <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Node.js</span>    <div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Django</span>     <div class="skill-bar"><div class="skill-fill" style="width:55%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Bootstrap</span>  <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
-    </div>
-
-    <div class="skill-card pixel-border-yellow">
-      <div class="skill-card-title" style="color:var(--pixel-yellow)">🎨 DESIGN TOOLS</div>
-      <div class="skill-item"><span class="skill-name">Photoshop</span>  <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Illustrator</span><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
-      <div class="skill-item"><span class="skill-name">VS Code</span>    <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+<section class="words-by" data-s="pass" aria-hidden="true">
+  <div><b>Java</b><img src="images/small/scene-103-experimental-photography.webp" alt=""><b>JavaScript</b><b>TypeScript</b><img src="images/small/picture-103-landscape-photography.webp" alt=""><b>React</b><b>Next.js</b><img src="images/small/scene-101-urban-exploration-photography.webp" alt=""><b>Node.js</b><b>MySQL</b><img src="images/small/picture-104-wildlife-photography.webp" alt=""><b>Python</b></div>
+  <div><b>Photoshop</b><img src="images/small/orange-smoothie.webp" alt=""><b>Illustrator</b><b>Photography</b><img src="images/small/motor.webp" alt=""><b>Posters</b><b>Logos</b><img src="images/small/picture-105-abstract-photgraphy.webp" alt=""><b>Mockups</b><b>Animated shorts</b><img src="images/small/picture-101-food-photography.webp" alt=""></div>
+</section>
+<section id="about" data-s="pin" aria-label="About Justin">
+  <div class="stage roll">
+    <p style="--n:0">I'm Justin, a computer science</p>
+    <p style="--n:1">student at Mabini Colleges.</p>
+    <p style="--n:2">I like making things people use</p>
+    <p style="--n:3">and things people look at.</p>
+    <p style="--n:4">So I build web systems for campus,</p>
+    <p style="--n:5">draw logos, cut posters together,</p>
+    <p style="--n:6">take photos when the light is good</p>
+    <p style="--n:7">and turn odd little stories</p>
+    <p style="--n:8">into animated shorts.</p>
+  </div>
+</section>
+<section id="videos" data-s="pin">
+  <div class="stage"><div class="glow" aria-hidden="true"><img src="images/glow/wait-lang-ma.webp" alt=""><img src="images/glow/dont-wake-the-giant.webp" alt=""><img src="images/glow/the-naughty-list.webp" alt=""><img src="images/glow/money-lifespan.webp" alt=""><img src="images/glow/whats-her-name.webp" alt=""><img src="images/glow/dont-yawn.webp" alt=""></div><div class="strip">
+    <header><h2>Animated shorts</h2><p class="lead">Vertical stories for YouTube Shorts. I direct them and make them with Claude and 3D animation tools. Turn the sound on in the player.</p></header>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/wait-lang-ma.webp" src="videos/wait-lang-ma.mp4" aria-label="Wait Lang, Ma!"></video><h3>Wait Lang, Ma!</h3><p>Taglish. A 90s kid sneaks out of nap time to play tumbang preso.</p></figure>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/dont-wake-the-giant.webp" src="videos/dont-wake-the-giant.mp4" aria-label="Don't Wake the Giant"></video><h3>Don't Wake the Giant</h3><p>Wake the giant and he eats you. Ted is the loudest kid in school.</p></figure>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/the-naughty-list.webp" src="videos/the-naughty-list.mp4" aria-label="The Naughty List"></video><h3>The Naughty List</h3><p>Santa takes everyone on the list. This year, Mom's name is on it.</p></figure>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/money-lifespan.webp" src="videos/money-lifespan.mp4" aria-label="One Dollar Left"></video><h3>One Dollar Left</h3><p>One dollar buys one day of life. Ted has one dollar.</p></figure>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/whats-her-name.webp" src="videos/whats-her-name.mp4" aria-label="What's Her Name"></video><h3>What's Her Name</h3><p>If your teacher forgets your name, you vanish.</p></figure>
+    <figure><video controls controlslist="nodownload" loop playsinline preload="none" poster="videos/dont-yawn.webp" src="videos/dont-yawn.mp4" aria-label="Don't Yawn"></video><h3>Don't Yawn</h3><p>Yawn in this town and you turn into a frog forever.</p></figure>
+  </div></div>
+</section>
+<section id="code">
+  <h2>Systems for real campus problems</h2>
+  <article id="crs" data-s="slide"><div class="card" style="--c:#ff7a3d;--t:#1c0a02">
+    <div><h3>Classroom Reservation System</h3><p>Teachers reserve a room or check in with a QR code, and students see which rooms are free. I worked on the admin and teacher room screens, the color-coded schedule and the mobile layout.</p><p>Team project. HTML, CSS and JavaScript, with a Spring Boot and MySQL backend by my teammate.</p><a href="https://mc-classroomreservation.github.io/CRS/">Open the live system</a><a href="https://github.com/mc-classroomreservation/CRS">See the code</a></div>
+    <div class="laptop"><img src="images/screens/crs.webp" alt="Sign-in page of the Classroom Reservation System" width="1200" height="750"></div>
+  </div></article>
+  <article id="registrar" data-s="slide"><div class="card" style="--c:#e6efee;--t:#050708">
+    <div><h3>Registrar Request System</h3><p>Students request school documents, watch their place in a live queue and claim them with a QR code. Staff verify requests, run the queue and export reports.</p><p>Class team project. Java server with an HTML, CSS and JavaScript portal.</p></div>
+    <div class="laptop"><img src="images/screens/registrar.webp" alt="Sign-in page of the Registrar Request System" width="1200" height="750"></div>
+  </div></article>
+  <article id="concern" data-s="slide"><div class="card" style="--c:#0f4a55;--t:#e6efee">
+    <div><h3>Student Concern System</h3><p>Students file a concern and follow its status. Staff add remarks and update it, and admins manage users and reports.</p><p>Next.js, React, TypeScript and Prisma.</p></div>
+    <div class="laptop"><img src="images/screens/concern.webp" alt="Sign-in page of the Student Concern System" width="1200" height="750"></div>
+  </div></article>
+</section>
+<section id="design">
+  <h2>One logo, everywhere</h2>
+  <div class="wine" data-s="pin"><div class="stage">
+    <img src="images/illustrator/official-logo-wine-10000.webp" alt="Grape Nuts Wine logo: a wine glass made of grapes and a leaf">
+    <img src="images/mockups/648405393-912494454993214-7194194745404823131-n.webp" alt="The logo burned into two oak barrels" class="open" style="--n:0;--at:50% 42%">
+    <img src="images/mockups/646852232-942442471571443-6242313752561313953-n.webp" alt="The logo on a wine bottle label" class="open" style="--n:1;--at:28% 50%">
+    <img src="images/mockups/648768822-1692863058554735-3711085617872190645-n-1.webp" alt="The logo on a lit street sign" class="open" style="--n:2;--at:50% 55%">
+    <img src="images/mockups/648524974-1613502343023442-4886355640244158473-n-1.webp" alt="The logo on a white apron" class="open" style="--n:3;--at:52% 40%">
+    <div class="words"><h3>Grape Nuts Wine</h3><p>Logo and brand mockups: barrel, bottle, signage and apron. Illustrator and Photoshop.</p></div>
+  </div></div>
+</section>
+<section class="posters" data-s="pin">
+  <div class="stage">
+    <h2>Posters and photo manipulation</h2>
+    <div class="fan">
+      <a href="images/photoshop/model-male-brick.webp" data-big style="--i:-2.5"><img src="images/small/model-male-brick.webp" alt="Portrait in front of a brick wall, warm color grade"></a>
+      <a href="images/photoshop/gaia-final-2.webp" data-big style="--i:-1.5"><img src="images/small/gaia-final-2.webp" alt="GAIA poster: a man masked with peso bills"></a>
+      <a href="images/photoshop/motor.webp" data-big style="--i:-0.5"><img src="images/small/motor.webp" alt="SURGE motorcycle poster"></a>
+      <a href="images/photoshop/gaia-final-3.webp" data-big style="--i:0.5"><img src="images/small/gaia-final-3.webp" alt="GAIA poster: a student with a VR headset under a digital globe"></a>
+      <a href="images/photoshop/orange-smoothie.webp" data-big style="--i:1.5"><img src="images/small/orange-smoothie.webp" alt="Nature's Smoothie advertisement"></a>
+      <a href="images/photoshop/pubmat.webp" data-big style="--i:2.5"><img src="images/small/pubmat.webp" alt="Stop the Spread, a poster against fake news"></a>
     </div>
   </div>
 </section>
-
-<!-- ===================== PROJECTS / GALLERY ===================== -->
-<section id="projects">
-  <div class="section-header"># ART_GALLERY.EXE</div>
-  <div class="section-rule"></div>
-
-  <div class="gallery-tabs">
-    <button class="gallery-tab active-all" onclick="filterGallery('all', this)">⊞ ALL WORKS</button>
-    <button class="gallery-tab" onclick="filterGallery('ps', this)">Ps PHOTOSHOP</button>
-    <button class="gallery-tab" onclick="filterGallery('ai', this)">Ai ILLUSTRATOR</button>
-  </div>
-
-  <div class="gallery-subtabs" id="psSubtabs" hidden>
-    <span class="gallery-subtabs-label">Ps CATEGORIES:</span>
-    <button class="gallery-subtab active-ps-sub" onclick="filterPsCategory('all', this)">ALL</button>
-    <button class="gallery-subtab" onclick="filterPsCategory('photography', this)">PHOTOGRAPHY</button>
-    <button class="gallery-subtab" onclick="filterPsCategory('mockups', this)">MOCK UPS</button>
-    <button class="gallery-subtab" onclick="filterPsCategory('pubmat', this)">PUBMAT</button>
-    <button class="gallery-subtab" onclick="filterPsCategory('manipulation', this)">PHOTO MANIPULATION</button>
-  </div>
-
-  <div class="gallery-grid" id="galleryGrid">
-
-    <!--
-    ╔══════════════════════════════════════════════════════════╗
-    ║  HOW TO ADD YOUR IMAGES                                  ║
-    ║                                                          ║
-    ║  1. Drop your image file into:                           ║
-    ║     images/photography/  images/mockups/                 ║
-    ║     images/photoshop/PM/  images/photoshop/PUBMAT/       ║
-    ║     images/illustrator/  ← for Illustrator works         ║
-    ║                                                          ║
-    ║  2. In each card below, remove the gallery-placeholder   ║
-    ║     div and replace it with:                             ║
-    ║     <img src="images/photoshop/your-file.jpg"            ║
-    ║          alt="Description of your work">                 ║
-    ║                                                          ║
-    ║  3. Update the title and description text too!           ║
-    ║                                                          ║
-    ║  4. To add MORE cards, copy a full gallery-item block    ║
-    ║     and paste it inside gallery-grid.                    ║
-    ║                                                          ║
-    ║  5. For Photoshop cards, set data-category to one of:   ║
-    ║     photography | mockups | pubmat | manipulation        ║
-    ╚══════════════════════════════════════════════════════════╝
-    -->
-
-    <!-- ── PS: PHOTOGRAPHY (10) ── -->
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Picture%20101%20-%20Food%20Photography.png" alt="Food Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">FOOD PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
+<section id="photos">
+  <h2>Photography</h2>
+  <div class="photos" data-s="pass">
+    <div style="--go:-22%">
+      <a href="images/photography/picture-101-food-photography.webp" data-big data-s="in"><img src="images/small/picture-101-food-photography.webp" alt="A pan in flames" width="1493" height="709"></a>
+      <a href="images/photography/scene-105-macro-photography.webp" data-big data-s="in"><img src="images/small/scene-105-macro-photography.webp" alt="A pale flower in the dark" width="1800" height="1012"></a>
+      <a href="images/photography/picture-104-wildlife-photography.webp" data-big data-s="in"><img src="images/small/picture-104-wildlife-photography.webp" alt="A small bird on a leaf" width="1800" height="1350"></a>
+      <a href="images/photography/scene-104-fine-art-photography.webp" data-big data-s="in"><img src="images/small/scene-104-fine-art-photography.webp" alt="A cemetery cross" width="1536" height="1024"></a>
     </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Pitcure%20102%20-%20Architectural%20Photography.jpg" alt="Architectural Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">ARCHITECTURAL PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
+    <div style="--go:16%">
+      <a href="images/photography/picture-105-abstract-photgraphy.webp" data-big data-s="in"><img src="images/small/picture-105-abstract-photgraphy.webp" alt="Sunlight through red and green leaves" width="1800" height="1350"></a>
+      <a href="images/photography/scene-101-urban-exploration-photography.webp" data-big data-s="in"><img src="images/small/scene-101-urban-exploration-photography.webp" alt="An abandoned building" width="1800" height="1013"></a>
+      <a href="images/photography/picture-103-landscape-photography.webp" data-big data-s="in"><img src="images/small/picture-103-landscape-photography.webp" alt="Sun on dark waves" width="1800" height="1350"></a>
     </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Picture%20103%20-%20Landscape%20Photography.jpg" alt="Landscape Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">LANDSCAPE PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Picture%20104%20-%20Wildlife%20Photography.jpg" alt="Wildlife Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">WILDLIFE PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Picture%20105%20-%20Abstract%20Photgraphy.jpg" alt="Abstract Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">ABSTRACT PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Scene%20101%20-%20Urban%20Exploration%20Photography.png" alt="Urban Exploration Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">URBAN EXPLORATION</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Scene%20102%20-Conceptual%20Portrait%20Photography.png" alt="Conceptual Portrait Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">CONCEPTUAL PORTRAIT</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Scene%20103%20-%20Experimental%20Photography.png" alt="Experimental Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">EXPERIMENTAL PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Scene%20104%20-%20Fine%20Art%20Photography.png" alt="Fine Art Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">FINE ART PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="photography" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photography/Scene%20105%20-%20Macro%20Photography.png" alt="Macro Photography">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MACRO PHOTOGRAPHY</div>
-        <div class="gallery-caption-desc">Photo editing &amp; color grading.</div>
-      </div>
-    </div>
-
-    <!-- ── PS: MOCK UPS (4) ── -->
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="mockups" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/mockups/646852232_942442471571443_6242313752561313953_n.jpg" alt="Mock Up">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MOCK UP #01</div>
-        <div class="gallery-caption-desc">Product &amp; brand mockup presentation.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="mockups" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/mockups/648405393_912494454993214_7194194745404823131_n.jpg" alt="Mock Up">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MOCK UP #02</div>
-        <div class="gallery-caption-desc">Product &amp; brand mockup presentation.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="mockups" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/mockups/648524974_1613502343023442_4886355640244158473_n%20(1).png" alt="Mock Up">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MOCK UP #03</div>
-        <div class="gallery-caption-desc">Product &amp; brand mockup presentation.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="mockups" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/mockups/648768822_1692863058554735_3711085617872190645_n%20(1).png" alt="Mock Up">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MOCK UP #04</div>
-        <div class="gallery-caption-desc">Product &amp; brand mockup presentation.</div>
-      </div>
-    </div>
-
-    <!-- ── PS: PUBMAT (1) ── -->
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="pubmat" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PUBMAT/PubMat.png" alt="Pubmat">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">PUBMAT</div>
-        <div class="gallery-caption-desc">Publication material &amp; promotional design.</div>
-      </div>
-    </div>
-
-    <!-- ── PS: PHOTO MANIPULATION (5) ── -->
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="manipulation" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PM/GAIA_Final%20(2).png" alt="GAIA">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">GAIA — FINAL</div>
-        <div class="gallery-caption-desc">Digital photo retouching &amp; compositing.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="manipulation" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PM/GAIA_Final%20(3).png" alt="GAIA">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">GAIA — VARIANT</div>
-        <div class="gallery-caption-desc">Digital photo retouching &amp; compositing.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ps" data-category="manipulation" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PM/Model%20%20Male%20Brick.png" alt="Model Male Brick">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MODEL — MALE BRICK</div>
-        <div class="gallery-caption-desc">Digital photo retouching &amp; compositing.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ps" data-category="manipulation" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PM/MOTOR.png" alt="Motor">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">MOTOR</div>
-        <div class="gallery-caption-desc">Digital photo retouching &amp; compositing.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-pink" data-type="ps" data-category="manipulation" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ps">Ps</div>
-        <img src="images/photoshop/PM/Orange%20Smoothie.png" alt="Orange Smoothie">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">ORANGE SMOOTHIE</div>
-        <div class="gallery-caption-desc">Digital photo retouching &amp; compositing.</div>
-      </div>
-    </div>
-
-    <!-- ── ILLUSTRATOR: LOGO (3) ── -->
-    <div class="gallery-item pixel-border-yellow" data-type="ai" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ai">Ai</div>
-        <img src="images/illustrator/logo/OFFICIAL%20LOGO%20WINE%2010000.png" alt="Official Logo Wine">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">OFFICIAL LOGO — WINE</div>
-        <div class="gallery-caption-desc">Branding &amp; logo using scalable vector art.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border" data-type="ai" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ai">Ai</div>
-        <img src="images/illustrator/logo/Screenshot%202026-05-22%20221647.png" alt="Logo Design">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">LOGO DESIGN #02</div>
-        <div class="gallery-caption-desc">Vector logo &amp; brand mark in Illustrator.</div>
-      </div>
-    </div>
-
-    <div class="gallery-item pixel-border-cyan" data-type="ai" onclick="openLightbox(this)">
-      <div class="gallery-thumb">
-        <div class="sw-badge ai">Ai</div>
-        <img src="images/illustrator/logo/Screenshot%202026-05-22%20221711.png" alt="Logo Design">
-      </div>
-      <div class="gallery-caption">
-        <div class="gallery-caption-title">LOGO DESIGN #03</div>
-        <div class="gallery-caption-desc">Vector logo &amp; brand mark in Illustrator.</div>
-      </div>
-    </div>
-
-  </div><!-- /gallery-grid -->
-</section>
-
-<!-- ── CERTIFICATES MODAL ── -->
-<div class="cert-modal" id="certModal" onclick="closeCertificates(event)">
-  <div class="cert-modal-panel pixel-border-yellow" onclick="event.stopPropagation()">
-    <div class="cert-modal-header">
-      <span class="cert-modal-title"># TESDA_CERTIFICATES.DB</span>
-      <button type="button" class="cert-modal-close" onclick="closeCertificates()">✕ CLOSE</button>
-    </div>
-    <p class="cert-modal-intro">TESDA &amp; Microsoft training credentials — click any certificate to view full size.</p>
-    <div class="cert-grid">
-
-      <button type="button" class="cert-card pixel-border" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Introduction%20to%20Visual%20Graphic%20Design.jpg"
-        data-title="INTRODUCTION TO VISUAL GRAPHIC DESIGN">
-        <img src="images/TESDA%20CERTIFICATE/Introduction%20to%20Visual%20Graphic%20Design.jpg" alt="Introduction to Visual Graphic Design">
-        <span class="cert-card-label">INTRO TO VISUAL GRAPHIC DESIGN</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border-cyan" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20a%20Logo.jpg"
-        data-title="DEVELOPING DESIGN FOR A LOGO">
-        <img src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20a%20Logo.jpg" alt="Developing Design for a Logo">
-        <span class="cert-card-label">DESIGN FOR A LOGO</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border-pink" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20Print%20Media.jpg"
-        data-title="DEVELOPING DESIGN FOR PRINT MEDIA">
-        <img src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20Print%20Media.jpg" alt="Developing Design for Print Media">
-        <span class="cert-card-label">DESIGN FOR PRINT MEDIA</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Developin%20Design%20for%20Product%20Packaging.jpg"
-        data-title="DEVELOPING DESIGN FOR PRODUCT PACKAGING">
-        <img src="images/TESDA%20CERTIFICATE/Developin%20Design%20for%20Product%20Packaging.jpg" alt="Developing Design for Product Packaging">
-        <span class="cert-card-label">PRODUCT PACKAGING</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border-cyan" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20User%20Experience.jpg"
-        data-title="DEVELOPING DESIGN FOR USER EXPERIENCE">
-        <img src="images/TESDA%20CERTIFICATE/Developing%20Design%20for%20User%20Experience.jpg" alt="Developing Design for User Experience">
-        <span class="cert-card-label">DESIGN FOR UX</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border-pink" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Designing%20Booth%20and%20Product%20%26%20Window%20Display.jpg"
-        data-title="DESIGNING BOOTH AND PRODUCT &amp; WINDOW DISPLAY">
-        <img src="images/TESDA%20CERTIFICATE/Designing%20Booth%20and%20Product%20%26%20Window%20Display.jpg" alt="Designing Booth and Product & Window Display">
-        <span class="cert-card-label">BOOTH &amp; WINDOW DISPLAY</span>
-      </button>
-
-      <button type="button" class="cert-card pixel-border-yellow" onclick="openCertificateView(this)"
-        data-src="images/TESDA%20CERTIFICATE/Microsoft%20Cybersecurity%20Course%3B%20Security%2C%20Compliance%2C%20and%20Identity%20Fundamentals.jpg"
-        data-title="MICROSOFT CYBERSECURITY — SCI FUNDAMENTALS">
-        <img src="images/TESDA%20CERTIFICATE/Microsoft%20Cybersecurity%20Course%3B%20Security%2C%20Compliance%2C%20and%20Identity%20Fundamentals.jpg" alt="Microsoft Cybersecurity Course">
-        <span class="cert-card-label">MICROSOFT CYBERSECURITY</span>
-      </button>
-
-    </div>
-  </div>
-</div>
-
-<!-- ── LIGHTBOX ── -->
-<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
-  <div class="lightbox-img-wrap">
-    <div class="gallery-placeholder" id="lbPlaceholder">
-      <div class="placeholder-icon" style="font-size:64px">🖼️</div>
-      <div class="placeholder-text" style="color:#555">YOUR IMAGE WILL<br>APPEAR HERE</div>
-    </div>
-    <img id="lightboxImg" src="" alt="" style="display:none">
-  </div>
-  <div class="lightbox-title" id="lightboxTitle">WORK TITLE</div>
-  <button class="lightbox-close" onclick="closeLightbox()">✕ CLOSE</button>
-</div>
-
-<!-- ===================== CONTACT ===================== -->
-<section id="contact">
-  <div class="section-header" style="text-align:center"># INSERT_COIN_TO_CONTINUE</div>
-  <div class="section-rule" style="margin:0 auto 48px"></div>
-
-  <div style="text-align:center">
-    <div class="contact-box pixel-border" style="text-align:left">
-      <p class="contact-intro">Let's connect! Whether you want to collaborate, hire, or just say hi — my inbox is always open.</p>
-      <div class="contact-links">
-        <a href="mailto:justin45la@email.com" class="contact-link">
-          <span class="icon-label">EMAIL</span>
-          justin45la@gmail.com
-        </a>
-        <a href="https://github.com/suduari" target="_blank" class="contact-link">
-          <span class="icon-label">GITHUB</span>
-          https://github.com/suduari
-        </a>
-        <a href="https://www.linkedin.com/in/justin-porcincula-a6b4712b2" target="_blank" class="contact-link">
-          <span class="icon-label">LINKEDIN</span>
-          https://www.linkedin.com/in/justin-porcincula-a6b4712b2
-        </a>
-        <a href="#" class="contact-link">
-          <span class="icon-label">LOCATION</span>
-          Vinzons, Camarines Norte, PH
-        </a>
-      </div>
-    </div>
-    <div style="margin-top:40px">
-      <a href="mailto:justin45la@gmail.com" class="btn-pixel btn-green">✉ SEND MESSAGE</a>
+    <div style="--go:-34%">
+      <a href="images/photography/pitcure-102-architectural-photography.webp" data-big data-s="in"><img src="images/small/pitcure-102-architectural-photography.webp" alt="A house with an orange door at dusk" width="1800" height="1239"></a>
+      <a href="images/photography/scene-103-experimental-photography.webp" data-big data-s="in"><img src="images/small/scene-103-experimental-photography.webp" alt="A blurred forest path" width="1800" height="1013"></a>
+      <a href="images/photography/scene-102-conceptual-portrait-photography.webp" data-big data-s="in"><img src="images/small/scene-102-conceptual-portrait-photography.webp" alt="A knife held in the dark, a horror concept" width="1536" height="864"></a>
     </div>
   </div>
 </section>
-
-<!-- ===================== FOOTER ===================== -->
-<footer>
-  <p style="margin-bottom:8px">JUSTIN S. PORCINCULA &nbsp;|&nbsp; <span>CS STUDENT &amp; DESIGNER</span> &nbsp;|&nbsp; PHILIPPINES</p>
-  <p>MADE WITH COFFEE AND TIME &nbsp;// &nbsp; <span>&copy; 2026</span> ALL RIGHTS RESERVED</p>
-  <p style="margin-top:12px;color:#444">▲ PRESS START TO PLAY ▲</p>
-</footer>
-
-<script src="js/main.js"></script>
+<section id="contact" data-s="pin">
+  <div class="stage">
+    <img src="images/photography/picture-101-food-photography.webp" alt="">
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <h2>Let's work together</h2>
+    <p>I'm open to jobs and internships in web development and design.</p>
+    <div class="go"><a class="btn" href="mailto:justin45la@gmail.com">justin45la@gmail.com</a><a class="btn line" href="https://www.linkedin.com/in/justin-porcincula-a6b4712b2">LinkedIn</a><a class="btn line" href="https://github.com/suduari">GitHub</a></div>
+  </div>
+</section>
+</main>
+<dialog id="big" aria-label="Full picture"><img src="" alt=""><button class="btn">Close</button></dialog>
+<script>
+{
+const clock = document.getElementById('clock'), menu = document.querySelector('details');
+const tick = () => { clock.textContent = 'PH ' + new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Manila' }); };
+tick(); setInterval(tick, 10000);
+const big = document.getElementById('big');
+addEventListener('click', e => {
+  const a = e.target.closest('[data-big]');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  Object.assign(big.firstElementChild, { src: a.href, alt: a.firstElementChild.alt });
+  big.showModal();
+});
+big.addEventListener('click', e => { if (e.target !== big.firstElementChild) big.close(); });
+// Hides the easy ways to save a video. It cannot stop someone with developer tools.
+addEventListener('contextmenu', e => { if (e.target.closest('video')) e.preventDefault(); });
+menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false; });
+addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
+addEventListener('keydown', e => { if (e.key === 'Escape') menu.open = false; });
+const root = document.documentElement;
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  root.classList.add('move');
+  for (const h of document.querySelectorAll('h2')) {
+    h.innerHTML = h.textContent.split(' ').map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ');
+    h.dataset.s = 'in';
+  }
+  const clamp = n => Math.min(1, Math.max(0, n));
+  // Each [data-s] element gets --p, 0 to 1, from where it is on the screen. CSS does the rest.
+  const progress = {
+    pin: (r, h) => -r.top / (r.height - h),
+    pass: (r, h) => (h - r.top) / (r.height + h),
+    slide: (r, h) => (h - r.top) / h,
+    in: (r, h) => (h - r.top) / (h * .55),
+  };
+  const scenes = [...document.querySelectorAll('[data-s]')].map(el => ({ el, now: -1 }));
+  // The card nearest the middle plays, muted until the visitor turns the sound on.
+  const videos = document.getElementById('videos'), cards = [...videos.querySelectorAll('figure')];
+  const lights = videos.querySelectorAll('.glow img');
+  let playing = null;
+  const strip = () => {
+    const box = videos.getBoundingClientRect(), mid = innerWidth / 2;
+    const dist = c => { const r = c.getBoundingClientRect(); return Math.abs(r.left + r.width / 2 - mid); };
+    let next = null;
+    if (box.top < innerHeight * .3 && box.bottom > innerHeight * .7) {
+      next = cards.reduce((a, b) => dist(b) < dist(a) ? b : a);
+      if (dist(next) > next.offsetWidth * .75) next = null;
+    }
+    if (next === playing) return;
+    lights.forEach((l, i) => l.classList.toggle('now', cards[i] === next));
+    if (playing) { playing.classList.remove('now'); playing.firstElementChild.pause(); }
+    playing = next;
+    if (!next) return;
+    next.classList.add('now');
+    next.firstElementChild.muted = true;
+    next.firstElementChild.play().catch(() => {}); // autoplay may be blocked; the controls still work
+  };
+  // Keyboard users: scroll the strip to the video that got focus.
+  videos.addEventListener('focusin', e => {
+    const i = cards.indexOf(e.target.closest('figure'));
+    if (i < 0 || !e.target.matches(':focus-visible') || cards[i] === playing) return;
+    const track = videos.querySelector('.strip'), c = cards[i];
+    const p = (c.offsetLeft + c.offsetWidth / 2 - innerWidth / 2) / (track.offsetWidth - innerWidth);
+    scrollTo(0, videos.offsetTop + p * (videos.offsetHeight - innerHeight));
+  });
+  const acts = [...document.querySelectorAll('.act')];
+  const rings = p => acts.forEach((act, n) => {
+    const k = (p - .155) / .205 - n, live = k > -.42 && k < 1.3 && p < 1;
+    if (act.classList.contains('live') === live) return;
+    act.classList.toggle('live', live);
+    act.querySelectorAll('video').forEach(v => live ? v.play().catch(() => {}) : v.pause());
+  });
+  const slides = scenes.filter(s => s.el.dataset.s === 'slide');
+  let running = false;
+  const frame = () => {
+    const h = innerHeight;
+    // offset math, not getBoundingClientRect: the transforms must not feed back into the progress
+    const goals = scenes.map(({ el }) => {
+      let top = -scrollY;
+      for (let e = el; e; e = e.offsetParent) top += e.offsetTop;
+      return clamp(progress[el.dataset.s]({ top, height: el.offsetHeight }, h));
+    });
+    let busy = false;
+    scenes.forEach((s, i) => {
+      if (s.now === goals[i]) return;
+      s.now = s.now < 0 || Math.abs(goals[i] - s.now) < .0005 ? goals[i] : s.now + (goals[i] - s.now) * .16;
+      s.el.style.setProperty('--p', s.now.toFixed(4));
+      s.el.classList.toggle('on', s.now > .6);
+      busy = true;
+    });
+    strip();
+    rings(scenes[0].now);
+    slides.forEach((s, i) => slides[i + 1] && s.el.style.setProperty('--cover', slides[i + 1].now.toFixed(4)));
+    root.style.setProperty('--page', (scrollY / (root.scrollHeight - h)).toFixed(4));
+    if (busy) requestAnimationFrame(frame); else running = false;
+  };
+  const wake = () => { if (!running) { running = true; requestAnimationFrame(frame); } };
+  addEventListener('scroll', wake, { passive: true });
+  addEventListener('resize', wake);
+  addEventListener('load', wake);
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    root.style.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3));
+    root.style.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3));
+  });
+  // Pictures and laptops lean towards the mouse.
+  const label = document.createElement('div');
+  label.className = 'label'; label.textContent = 'View'; label.ariaHidden = 'true';
+  document.body.append(label);
+  // Project names in the resume show their screen beside the mouse.
+  const peek = document.createElement('img');
+  peek.className = 'peek'; peek.alt = '';
+  document.body.append(peek);
+  addEventListener('pointermove', e => {
+    const row = e.pointerType === 'mouse' && e.target.closest?.('[data-peek]');
+    peek.classList.toggle('on', !!row);
+    if (!row) return;
+    if (peek.getAttribute('src') !== row.dataset.peek) peek.src = row.dataset.peek;
+    peek.style.translate = `${Math.min(e.clientX + 28, innerWidth - peek.offsetWidth - 16)}px ${e.clientY - peek.offsetHeight / 2}px`;
+    peek.style.setProperty('--turn', `${(e.movementX || 0) * .5}deg`);
+  });
+  addEventListener('scroll', () => peek.classList.remove('on'), { passive: true });
+  let leaning = null;
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    const el = e.target.closest?.('[data-big],.laptop');
+    if (leaning && leaning !== el) { leaning.style.removeProperty('--tx'); leaning.style.removeProperty('--ty'); }
+    leaning = el;
+    label.classList.toggle('on', !!el?.matches('[data-big]'));
+    label.style.translate = `${e.clientX}px ${e.clientY}px`;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    el.style.setProperty('--tx', ((e.clientX - r.left) / r.width * 2 - 1).toFixed(3));
+    el.style.setProperty('--ty', ((e.clientY - r.top) / r.height * 2 - 1).toFixed(3));
+  });
+  // Embers rise from the fire and move away from the pointer. Runs only while the section is visible.
+  const canvas = document.getElementById('embers'), g = canvas.getContext('2d');
+  const mouse = { x: -999, y: -999 };
+  canvas.parentElement.addEventListener('pointermove', e => { const r = canvas.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+  canvas.parentElement.addEventListener('pointerleave', () => { mouse.x = -999; });
+  const ember = low => ({ x: Math.random() * canvas.width, y: canvas.height * (low ? 1.02 : Math.random()), r: 1 + Math.random() * 2.6, vx: 0, up: .7 + Math.random() * 2.2, seed: Math.random() * 9 });
+  let embers = [], burning = false, last = 0;
+  const burn = now => {
+    if (!burning) return;
+    const dt = Math.min(3, (now - last) / 16.7); last = now;
+    g.clearRect(0, 0, canvas.width, canvas.height);
+    g.globalCompositeOperation = 'lighter';
+    embers.forEach((m, i) => {
+      const dx = m.x - mouse.x, dy = m.y - mouse.y, near = Math.max(0, 1 - Math.hypot(dx, dy) / 150);
+      m.vx = m.vx * .94 + Math.sign(dx) * near * 1.3;
+      m.x += (m.vx + Math.sin(now / 700 + m.seed) * .6) * dt;
+      m.y -= m.up * (1 + near * 2) * dt;
+      if (m.y < -10) embers[i] = ember(true);
+      const a = Math.min(1, m.y / canvas.height + .15) * (.65 + .35 * Math.sin(now / 90 + m.seed * 7));
+      g.fillStyle = `rgba(255,150,70,${a * .22})`; g.beginPath(); g.arc(m.x, m.y, m.r * 3.4, 0, 7); g.fill();
+      g.fillStyle = `rgba(255,205,140,${a})`; g.beginPath(); g.arc(m.x, m.y, m.r, 0, 7); g.fill();
+    });
+    requestAnimationFrame(burn);
+  };
+  const fit = () => { canvas.width = canvas.clientWidth; canvas.height = canvas.clientHeight; embers = Array.from({ length: Math.min(110, canvas.width / 7) }, () => ember()); };
+  fit(); addEventListener('resize', fit);
+  new IntersectionObserver(([v]) => { if (v.isIntersecting === burning) return; burning = v.isIntersecting; last = performance.now(); if (burning) requestAnimationFrame(burn); }).observe(canvas);
+  wake();
+}
+}
+</script>
 </body>
 </html>
